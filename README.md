@@ -1,3 +1,5 @@
+<p align="center"><img src="art/owlcs-banner.svg" alt="OWLCS" width="920"></p>
+
 # OWLCS
 
 **PC Card Services + Socket Services for OS/2**, in one driver, for machines with an Intel
@@ -21,6 +23,33 @@ It's a single file. No installer: copy it in and change two lines in `CONFIG.SYS
 - **Careful resource arbitration.** It hands out an I/O range only if nothing already answers
   there, never one overlapping the IDE, serial, parallel, game or video ports, and never an IRQ
   another driver has unmasked.
+
+## Why it beats IBM's stack
+
+IBM's `PCMCIA.SYS` + `IBM2SS01.SYS` are the reason PC Cards on a 7xx are a coin-flip. The
+problems are structural, not tuning:
+
+- **Power cycling.** IBM powers a card only when a driver *configures* it, and cuts/re-applies
+  power on every configure and release. Cards that want a stable rail glitch; some enumerate once,
+  then drop on the next cycle. OWLCS powers a card on insertion and leaves it powered until it
+  leaves the socket — one clean power-up, no churn.
+- **IRQ-dependent detection.** IBM wants a status-change interrupt to notice insert/remove. On a
+  loaded 7xx there often isn't a free one, so events get missed. OWLCS polls the socket 32×/second,
+  so detection works with zero interrupts to spare.
+- **Bolted-on power management.** Suspend/resume is a separate add-on (`$ICPMOS2.SYS`), and it
+  shows. OWLCS handles resume itself: re-powers a card that lost its rail, restores its
+  configuration and its I/O and memory windows, and hands drivers a resume event.
+- **Careless resource handouts.** IBM will assign an I/O range or IRQ that collides with the IDE,
+  serial, parallel, game or video hardware on the planar — the source of the random hangs. OWLCS
+  probes an I/O range before handing it out and refuses any that overlaps a live port, or an IRQ
+  another driver has already unmasked.
+- **Four moving parts vs one.** Card Services + Socket Services + the PM add-on + DOS support,
+  against a single `BASEDEV=OWLCS.SYS`. Same `PCMCIA$` device and IDC calls, so every existing
+  client keeps working — drop two lines, add one.
+- **It's ours.** Open, debuggable, fixable, and not frozen on top of IBM binaries nobody maintains.
+
+Net: a card that "sometimes works" under IBM's stack tends to just work, every boot, under OWLCS —
+which is what the 755C/755CX testing showed.
 
 ## Install
 

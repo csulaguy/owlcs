@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 590" width="1280" height="590">
+  <title>OWLCS</title>
+
+  <!-- connector lines: every card plugs into the owl (the socket) -->
+  <g stroke="#2b6cb0" stroke-width="2.5" stroke-dasharray="3 7" opacity="0.4" fill="none" stroke-linecap="round">
+    <path d="M300 130 C400 130 430 250 505 282"/>
+    <path d="M300 290 H505"/>
+    <path d="M300 450 C400 450 430 330 505 300"/>
+    <path d="M980 130 C880 130 850 250 775 282"/>
+    <path d="M980 290 H775"/>
+    <path d="M980 450 C880 450 850 330 775 300"/>
+  </g>
+
+  <!-- ===== the owl (same character as AIROWL/OwlWave), centered ===== -->
+  <g transform="translate(430,69) scale(0.82)">
+    <!-- body -->
+    <path d="M256 470 C140 470 92 392 92 300 C92 214 120 150 150 118 L132 52 L206 100 C222 96 240 94 256 94 C272 94 290 96 306 100 L380 52 L362 118 C392 150 420 214 420 300 C420 392 372 470 256 470 Z"
+          fill="#7a4e2d" stroke="#2a1a10" stroke-width="10" stroke-linejoin="round"/>
+    <!-- belly -->
+    <path d="M256 456 C186 456 158 400 160 342 C162 300 196 282 256 282 C316 282 350 300 352 342 C354 400 326 456 256 456 Z" fill="#e8cfa6"/>
+    <g fill="none" stroke="#b08a5a" stroke-width="6" stroke-linecap="round">
+      <path d="M212 330 q10 10 20 0 M244 330 q10 10 20 0 M276 330 q10 10 20 0"/>
+      <path d="M196 368 q10 10 20 0 M228 368 q10 10 20 0 M260 368 q10 10 20 0 M292 368 q10 10 20 0"/>
+      <path d="M212 406 q10 10 20 0 M244 406 q10 10 20 0 M276 406 q10 10 20 0"/>
+    </g>
+    <!-- facial discs -->
+    <circle cx="190" cy="206" r="72" fill="#f3e3c3" stroke="#2a1a10" stroke-width="8"/>
+    <circle cx="322" cy="206" r="72" fill="#f3e3c3" stroke="#2a1a10" stroke-width="8"/>
+    <!-- eyes -->
+    <circle cx="190" cy="210" r="48" fill="#ffc531" stroke="#2a1a10" stroke-width="6"/>
+    <circle cx="322" cy="210" r="48" fill="#ffc531" stroke="#2a1a10" stroke-width="6"/>
+    <circle cx="218" cy="222" r="21" fill="#140c06"/>
+    <circle cx="350" cy="222" r="21" fill="#140c06"/>
+    <circle cx="225" cy="215" r="6" fill="#fff"/>
+    <circle cx="357" cy="215" r="6" fill="#fff"/>
+    <!-- heavy lids -->
+    <path d="M140 210 A50 50 0 0 1 240 200 L240 204 Q190 196 140 214 Z" fill="#7a4e2d" stroke="#2a1a10" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M272 200 A50 50 0 0 1 372 210 L372 214 Q322 192 272 204 Z" fill="#7a4e2d" stroke="#2a1a10" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M142 186 Q190 150 240 176 L240 204 Q190 196 140 214 Z" fill="#7a4e2d"/>
+    <path d="M272 176 Q322 144 372 186 L372 214 Q322 192 272 204 Z" fill="#7a4e2d"/>
+    <path d="M140 214 Q190 196 240 204" fill="none" stroke="#2a1a10" stroke-width="7" stroke-linecap="round"/>
+    <path d="M272 204 Q322 192 372 214" fill="none" stroke="#2a1a10" stroke-width="7" stroke-linecap="round"/>
+    <!-- brows -->
+    <path d="M138 160 L238 168" stroke="#2a1a10" stroke-width="14" stroke-linecap="round"/>
+    <path d="M274 160 Q322 116 378 140" fill="none" stroke="#2a1a10" stroke-width="14" stroke-linecap="round"/>
+    <!-- beak -->
+    <path d="M238 250 L274 250 L256 292 Z" fill="#f29b1d" stroke="#2a1a10" stroke-width="7" stroke-linejoin="round"/>
+    <!-- feet -->
+    <g fill="#f29b1d" stroke="#2a1a10" stroke-width="6" stroke-linejoin="round">
+      <path d="M200 462 l-14 26 h14 l6 -14 l6 14 h14 l-10 -26 Z"/>
+      <path d="M300 462 l-14 26 h14 l6 -14 l6 14 h14 l-10 -26 Z"/>
+    </g>
+  </g>
+
+  <!-- ================= PC Card tiles ================= -->
+  <!-- each: a PCMCIA card (dark 68-pin edge facing the owl) with its topology icon -->
+
+  <!-- LEFT: WIFI (connector on the right) -->
+  <g transform="translate(200,130)">
+    <rect x="-100" y="-48" width="200" height="96" rx="12" fill="#e2e8f0" stroke="#2a1a10" stroke-width="4"/>
+    <rect x="84" y="-34" width="16" height="68" fill="#2a1a10"/>
+    <g stroke="#f29b1d" stroke-width="2"><path d="M87 -28h10 M87 -20h10 M87 -12h10 M87 -4h10 M87 4h10 M87 12h10 M87 20h10 M87 28h10"/></g>
+    <g transform="translate(-6,-8)">
+      <g fill="none" stroke="#2b6cb0" stroke-width="5" stroke-linecap="round">
+        <path d="M-22 -2 a30 30 0 0 1 44 0"/><path d="M-13 8 a17 17 0 0 1 26 0"/>
+      </g>
+      <circle cx="0" cy="16" r="5" fill="#2b6cb0"/>
+    </g>
+    <text x="-6" y="38" text-anchor="middle" font-family="DejaVu Sans, Verdana, sans-serif" font-weight="bold" font-size="19" fill="#2a1a10">WIFI</text>
+  </g>
+
+  <!-- LEFT: LAN -->
+  <g transform="translate(200,290)">
+    <rect x="-100" y="-48" width="200" height="96" rx="12" fill="#e2e8f0" stroke="#2a1a10" stroke-width="4"/>
+    <rect x="84" y="-34" width="16" height="68" fill="#2a1a10"/>
+    <g stroke="#f29b1d" stroke-width="2"><path d="M87 -28h10 M87 -20h10 M87 -12h10 M87 -4h10 M87 4h10 M87 12h10 M87 20h10 M87 28h10"/></g>
+    <g transform="translate(-6,-6)">
+      <g stroke="#2b6cb0" stroke-width="4" fill="none" stroke-linecap="round"><path d="M0 -9 V2 M-20 2 H20 M-20 2 V8 M0 2 V8 M20 2 V8"/></g>
+      <g fill="#2b6cb0"><rect x="-10" y="-23" width="20" height="14" rx="2"/><rect x="-28" y="8" width="16" height="12" rx="2"/><rect x="-8" y="8" width="16" height="12" rx="2"/><rect x="12" y="8" width="16" height="12" rx="2"/></g>
+    </g>
+    <text x="-6" y="40" text-anchor="middle" font-family="DejaVu Sans, Verdana, sans-serif" font-weight="bold" font-size="19" fill="#2a1a10">LAN</text>
+  </g>
+
+  <!-- LEFT: MODEM -->
+  <g transform="translate(200,450)">
+    <rect x="-100" y="-48" width="200" height="96" rx="12" fill="#e2e8f0" stroke="#2a1a10" stroke-width="4"/>
+    <rect x="84" y="-34" width="16" height="68" fill="#2a1a10"/>
+    <g stroke="#f29b1d" stroke-width="2"><path d="M87 -28h10 M87 -20h10 M87 -12h10 M87 -4h10 M87 4h10 M87 12h10 M87 20h10 M87 28h10"/></g>
+    <g transform="translate(-6,-10)" fill="#2b6cb0">
+      <g transform="rotate(-40)"><rect x="-24" y="-7" width="48" height="14" rx="7"/><circle cx="-22" cy="0" r="9"/><circle cx="22" cy="0" r="9"/></g>
+    </g>
+    <text x="-6" y="38" text-anchor="middle" font-family="DejaVu Sans, Verdana, sans-serif" font-weight="bold" font-size="19" fill="#2a1a10">MODEM</text>
+  </g>
+
+  <!-- RIGHT: SERIAL (connector on the left) -->
+  <g transform="translate(1080,130)">
+    <rect x="-100" y="-48" width="200" height="96" rx="12" fill="#e2e8f0" stroke="#2a1a10" stroke-width="4"/>
+    <rect x="-100" y="-34" width="16" height="68" fill="#2a1a10"/>
+    <g stroke="#f29b1d" stroke-width="2"><path d="M-97 -28h10 M-97 -20h10 M-97 -12h10 M-97 -4h10 M-97 4h10 M-97 12h10 M-97 20h10 M-97 28h10"/></g>
+    <g transform="translate(6,-6)">
+      <path d="M-24 -11 L24 -11 L19 13 L-19 13 Z" fill="none" stroke="#2b6cb0" stroke-width="4" stroke-linejoin="round"/>
+      <g fill="#2b6cb0"><circle cx="-13" cy="-3" r="2.6"/><circle cx="-4.3" cy="-3" r="2.6"/><circle cx="4.3" cy="-3" r="2.6"/><circle cx="13" cy="-3" r="2.6"/><circle cx="-9" cy="6" r="2.6"/><circle cx="0" cy="6" r="2.6"/><circle cx="9" cy="6" r="2.6"/></g>
+    </g>
+    <text x="6" y="38" text-anchor="middle" font-family="DejaVu Sans, Verdana, sans-serif" font-weight="bold" font-size="19" fill="#2a1a10">SERIAL</text>
+  </g>
+
+  <!-- RIGHT: HARD DISK -->
+  <g transform="translate(1080,290)">
+    <rect x="-100" y="-48" width="200" height="96" rx="12" fill="#e2e8f0" stroke="#2a1a10" stroke-width="4"/>
+    <rect x="-100" y="-34" width="16" height="68" fill="#2a1a10"/>
+    <g stroke="#f29b1d" stroke-width="2"><path d="M-97 -28h10 M-97 -20h10 M-97 -12h10 M-97 -4h10 M-97 4h10 M-97 12h10 M-97 20h10 M-97 28h10"/></g>
+    <g transform="translate(6,-4)" stroke="#1e4e82" stroke-width="2.5">
+      <path d="M-20 -14 v28 a20 7 0 0 0 40 0 v-28" fill="#2b6cb0"/>
+      <ellipse cx="0" cy="-14" rx="20" ry="7" fill="#4a90d9"/>
+      <ellipse cx="0" cy="-1" rx="20" ry="7" fill="none"/>
+    </g>
+    <text x="6" y="40" text-anchor="middle" font-family="DejaVu Sans, Verdana, sans-serif" font-weight="bold" font-size="19" fill="#2a1a10">HARD DISK</text>
+  </g>
+
+  <!-- RIGHT: SOUND -->
+  <g transform="translate(1080,450)">
+    <rect x="-100" y="-48" width="200" height="96" rx="12" fill="#e2e8f0" stroke="#2a1a10" stroke-width="4"/>
+    <rect x="-100" y="-34" width="16" height="68" fill="#2a1a10"/>
+    <g stroke="#f29b1d" stroke-width="2"><path d="M-97 -28h10 M-97 -20h10 M-97 -12h10 M-97 -4h10 M-97 4h10 M-97 12h10 M-97 20h10 M-97 28h10"/></g>
+    <g transform="translate(-2,-8)">
+      <path d="M-22 -9 h10 l13 -11 v40 l-13 -11 h-10 z" fill="#2b6cb0"/>
+      <g fill="none" stroke="#f29b1d" stroke-width="4" stroke-linecap="round"><path d="M6 -8 a13 13 0 0 1 0 22"/><path d="M13 -15 a22 22 0 0 1 0 36"/></g>
+    </g>
+    <text x="-2" y="38" text-anchor="middle" font-family="DejaVu Sans, Verdana, sans-serif" font-weight="bold" font-size="19" fill="#2a1a10">SOUND</text>
+  </g>
+
+  <!-- ================= title ================= -->
+  <text x="640" y="534" text-anchor="middle" font-family="DejaVu Sans, Verdana, sans-serif" font-weight="bold" font-size="62" fill="#2a1a10" letter-spacing="2">OWL<tspan fill="#2b6cb0">CS</tspan></text>
+  <text x="640" y="570" text-anchor="middle" font-family="DejaVu Sans, Verdana, sans-serif" font-size="24" fill="#4a3a2e">one PC Card Services driver for OS/2 — every card, one clean install</text>
+</svg>
